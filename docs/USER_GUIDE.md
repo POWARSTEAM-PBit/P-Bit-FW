@@ -12,7 +12,7 @@ Idiomas de interfaz disponibles: Español, Catalán, English
 > No sumergir el dispositivo en agua ni exponer a lluvia. El P-Bit no es resistente al agua.
 
 > **⚠️ PRECAUCIÓN**
-> El P-Bit está pensado para funcionar principalmente con `3 baterías AAA`. El USB-C es el puerto de programación y también puede alimentar el equipo a 5 V desde un PC o powerbank como recurso auxiliar, pero no es el modo recomendado de uso diario. No conectar a fuentes de tensión superiores ni modificar la alimentación eléctrica sin conocimiento técnico.
+> El P-Bit está pensado para funcionar principalmente con `4 baterías AAA`. El USB-C es el puerto de programación y también puede alimentar el equipo a 5 V desde un PC o powerbank como recurso auxiliar, pero no es el modo recomendado de uso diario. No conectar a fuentes de tensión superiores ni modificar la alimentación eléctrica sin conocimiento técnico.
 
 > **⚠️ PRECAUCIÓN**
 > Algunos sensores externos (sensor de suelo, sonda de temperatura) requieren conexión correcta al conector correspondiente. Conectar o desconectar sensores externos **con el dispositivo apagado** siempre que sea posible.
@@ -40,7 +40,7 @@ Para información más completa de pinout, defaults, NVS, pantallas, sensores y 
 | Parámetro | Valor |
 |---|---|
 | Procesador | ESP32 |
-| Alimentación | 3 baterías AAA recomendado; USB-C 5 V para programación/alimentación auxiliar |
+| Alimentación | 4 baterías AAA recomendado; USB-C 5 V para programación/alimentación auxiliar |
 | Pantalla | TFT ST7735, 160 × 128 px, color |
 | Interfaz de usuario | Encoder rotatorio con pulsador |
 | Indicador de estado | LED RGB |
@@ -67,7 +67,7 @@ Para información más completa de pinout, defaults, NVS, pantallas, sensores y 
 
 | Elemento | Referencia visible / pin | Uso |
 |---|---|---|
-| Portapilas | 3 × AAA | Alimentación recomendada |
+| Portapilas | 4 × AAA | Alimentación recomendada |
 | USB-C | 5 V | Programación y alimentación auxiliar |
 | Sensor de suelo | `IO35` / `GPIO35` | Entrada analógica externa |
 | Termómetro DS18B20 | `IO33` / `GPIO33` | Sonda externa 1-Wire |
@@ -86,7 +86,7 @@ Para información más completa de pinout, defaults, NVS, pantallas, sensores y 
 - Sensor de sonido (integrado en placa)
 - Puerto visible de PCB para sensor de humedad de suelo (`IO35`)
 - Puerto visible de PCB para sonda de temperatura Termómetro, identificador técnico DS18B20 (`IO33`)
-- Portapilas para `3 baterías AAA` como alimentación recomendada
+- Portapilas para `4 baterías AAA` como alimentación recomendada
 - Puerto USB-C para programación y alimentación auxiliar 5 V
 - Encoder rotatorio con pulsador (control principal)
 
@@ -118,7 +118,7 @@ Esta guía lleva a alguien que nunca ha usado el P-Bit hasta ver su primer dato 
 
 **Necesitas:**
 - El P-Bit con firmware cargado
-- 3 baterías AAA
+- 4 baterías AAA
 - Sensores externos opcionales: sensor de suelo (`IO35`) y sonda Termómetro/DS18B20 (`IO33`)
 - Cable USB-C solo si vas a programar, diagnosticar o alimentar de forma auxiliar desde un PC/powerbank
 
@@ -129,7 +129,7 @@ Esta guía lleva a alguien que nunca ha usado el P-Bit hasta ver su primer dato 
 
 ### Paso 1 — Conectar y encender
 
-1. Coloca 3 baterías AAA en el portapilas respetando la polaridad.
+1. Coloca 4 baterías AAA en el portapilas respetando la polaridad.
 2. Alimenta el P-Bit con el portapilas conectado al equipo.
 3. La pantalla se enciende en unos segundos.
 
@@ -783,7 +783,7 @@ El LED RGB indica el estado visible del dispositivo. En diales y tarjetas sigue 
 | La pantalla muestra `Sin sensor` en Termómetro | Sonda DS18B20 no conectada o mal conectada | Verificar conexión en `IO33` |
 | La pantalla muestra `Sin sensor` en Suelo | Sensor de suelo no conectado | Verificar conexión en `IO35` |
 | El sensor de Suelo muestra valores incorrectos | Sin calibración o calibración en condiciones diferentes | Recalibrar con `Calibrar sensor` |
-| La pantalla no enciende | Baterías agotadas, mal orientadas o portapilas sin contacto | Revisar polaridad, cambiar las 3 AAA y comprobar conexión del portapilas |
+| La pantalla no enciende | Baterías agotadas, mal orientadas o portapilas sin contacto | Revisar polaridad, cambiar las 4 AAA y comprobar conexión del portapilas |
 | El equipo solo funciona conectado por USB-C | Baterías descargadas o problema en el portapilas | Sustituir baterías y revisar contactos; USB-C es auxiliar/programación |
 | No encuentro configuración WiFi | No existe flujo WiFi en el firmware inicial | No es una función disponible en esta versión |
 | No encuentro emparejamiento Bluetooth | Bluetooth/BLE no es función pública de aula en esta versión | Usar solo bajo instrucciones de soporte/fábrica |
@@ -800,7 +800,7 @@ El LED RGB indica el estado visible del dispositivo. En diales y tarjetas sigue 
 
 - **Limpiar los sensores externos** con un paño seco. No usar líquidos ni solventes sobre la placa.
 - **Recalibrar el sensor de suelo** si se cambia el tipo de sustrato o la fuente de alimentación.
-- **Cambiar las 3 baterías AAA juntas** cuando el equipo muestre inestabilidad, reinicios o menor autonomía.
+- **Cambiar las 4 baterías AAA juntas** cuando el equipo muestre inestabilidad, reinicios o menor autonomía.
 - **Verificar la build activa** antes de entregar el dispositivo. Seguir `docs/PRODUCTION_CHECKLIST.md`.
 - Bluetooth/BLE no debe presentarse como función pública de usuario final en esta versión.
 - No usar la pantalla de Sonido como instrumento de medición acústica. Sus valores son relativos e interpretativos.

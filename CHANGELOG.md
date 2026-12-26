@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-26
+
+### Documentación — Alimentación: 4 baterías AAA
+
+- El P-Bit lleva **4 baterías AAA** (confirmado por Pablo como dato definitivo). Corregido `3 baterías AAA` en `README.md`, `docs/PBIT_KNOWLEDGE_BASE.md`, `docs/PROJECT.md`, `docs/USER_GUIDE.md`, `docs/TECHNICAL.md`, `docs/PRODUCTION_CHECKLIST.md`, `docs/PRODUCTION_RELEASE.md` y `docs/ROADMAP.md`. Las entradas antiguas de este changelog se conservan como historial. Solo Markdown: sin cambios de firmware.
+
 ## 2026-10-12
 
 ### Firmware — Corrección de acceso al setup de Planta Lab

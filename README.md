@@ -2,7 +2,7 @@
 
 Firmware PlatformIO/Arduino para el P-Bit: placa educativa ambiental portátil basada en ESP32 con TFT ST7735, encoder, LED RGB, buzzer, sensores ambientales y conectividad inalámbrica del ESP32 reservada para configuración futura/fábrica.
 
-Alimentación recomendada del producto: `3 baterías AAA`. El puerto USB-C se usa principalmente para programación y puede alimentar el equipo desde PC o powerbank como recurso auxiliar, pero no es el modo recomendado de uso diario.
+Alimentación recomendada del producto: `4 baterías AAA`. El puerto USB-C se usa principalmente para programación y puede alimentar el equipo desde PC o powerbank como recurso auxiliar, pero no es el modo recomendado de uso diario.
 
 ## Build y flash rápido
 
@@ -32,7 +32,7 @@ En Windows, si `platformio` no está en PATH:
 - Modelos real/Demo separados; Demo usa General y no escribe perfiles. Planta Lab todavía no pertenece a las escenas Demo. Presets por especie, historial diario y consejos sostenidos/combinaciones no implementados.
 - Carrusel de producción: `Inicio`, `Clima Lab`, `Planta Lab` si Suelo está conectado, `Termo Lab`, 6 sensores en Sensor Zone, `Timer`, `Sistema`.
 - Sensor Zone: `Temperatura`, `Humedad`, `Luz`, `Sonido`, `Suelo` y `Termómetro`; pulsación corta cambia `Principal -> Rango -> Ficha -> Dato -> Curva`. `Sonido` añade `Sonido VU` y `Sonido Onda` tras `Principal`.
-- Alimentación de producto: `3 baterías AAA`; USB-C para programación/alimentación auxiliar.
+- Alimentación de producto: `4 baterías AAA`; USB-C para programación/alimentación auxiliar.
 - Idiomas: Español, Catalán, English.
 - WiFi y Bluetooth forman parte del ESP32, pero el firmware inicial no ofrece configuración WiFi ni flujo público de Bluetooth. BLE queda desactivado de fábrica.
 
@@ -58,4 +58,4 @@ La validación final de producción sigue abierta. El diseño previo se conserva
 ## Producción
 
 Antes de entregar builds o unidades: seguir `docs/PRODUCTION_CHECKLIST.md`.
-Verificar: funcionamiento con `3 baterías AAA`, USB-C tratado como programación/auxiliar, BLE no anuncia, `PBIT_ENABLE_SERIAL_PLOTTER=0`, sin `FIRMWARE_DEBUG`, carrusel correcto.
+Verificar: funcionamiento con `4 baterías AAA`, USB-C tratado como programación/auxiliar, BLE no anuncia, `PBIT_ENABLE_SERIAL_PLOTTER=0`, sin `FIRMWARE_DEBUG`, carrusel correcto.

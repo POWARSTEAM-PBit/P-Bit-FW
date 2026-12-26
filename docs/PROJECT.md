@@ -8,7 +8,7 @@ Actualizado: 2026-10-12
 
 El P-Bit es una placa educativa ambiental portátil basada en ESP32. Mide variables del entorno, las muestra en una pantalla TFT y permite configurar alertas, explorar datos históricos y gestionar un temporizador, todo con un encoder rotatorio como único control físico.
 
-El uso recomendado de producto es con `3 baterías AAA`. El puerto USB-C queda principalmente para programación del firmware y también puede alimentar el equipo desde un ordenador o powerbank como recurso auxiliar, pero no es la alimentación principal recomendada para aula/campo.
+El uso recomendado de producto es con `4 baterías AAA`. El puerto USB-C queda principalmente para programación del firmware y también puede alimentar el equipo desde un ordenador o powerbank como recurso auxiliar, pero no es la alimentación principal recomendada para aula/campo.
 
 Está diseñado para actividades de observación, experimentación y aprendizaje en contextos STEAM: educación primaria y secundaria, laboratorio escolar, terrarios, plantas, aulas y espacios exteriores.
 
@@ -36,7 +36,7 @@ El P-Bit existe para que niños, docentes y educadores puedan:
 |---|---|
 | MCU | ESP32 (módulo Dev) |
 | Framework | Arduino via PlatformIO |
-| Alimentación recomendada | 3 baterías AAA |
+| Alimentación recomendada | 4 baterías AAA |
 | USB-C | Programación y alimentación auxiliar 5 V por PC/powerbank |
 | RAM / Flash de la build comprobada | Ver [PRODUCTION_RELEASE](PRODUCTION_RELEASE.md); dependen del candidato compilado |
 
@@ -206,7 +206,7 @@ El idioma se selecciona en el primer encendido y puede cambiarse desde `Sistema 
 - El Modo demo es runtime: se activa encendiendo con el encoder presionado durante el logo o con pulsación larga desde `Inicio`, muestra una señal visual breve, rota escenas representativas de la versión de producción con dwell variable, anima valores y gráficas con curvas suaves, sale con giro/pulsación y no modifica preferencias guardadas. Queda validación visual final en hardware.
 - BLE sale apagado de fábrica y no forma parte del flujo normal de aula.
 - WiFi existe como capacidad del ESP32, pero el firmware inicial no incluye configuración de red ni funciones de usuario basadas en WiFi.
-- USB-C no debe presentarse como alimentación principal de uso diario; la recomendación de producto es `3 baterías AAA`.
+- USB-C no debe presentarse como alimentación principal de uso diario; la recomendación de producto es `4 baterías AAA`.
 - El ghosting/flicker de pantallas queda resuelto por ahora en hardware real; mantener vigilancia de regresión visual junto con la calibración RGB y la confirmación BLE off.
 
 ---
