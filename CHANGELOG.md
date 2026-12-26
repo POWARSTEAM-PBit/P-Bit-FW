@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-26
+
+### CI — Compilación y releases automáticas
+
+- `BUILD.yml` ya no copia `idedata.json`: es metadata para editores que `platformio run` no genera, y su ausencia detenía el job después de compilar. Se añadió el 2026-05-20 (`e7967dc`); la última release automática es del 2026-05-19. Sin cambios de firmware.
+
 ## 2026-10-12
 
 ### Firmware — Corrección de acceso al setup de Planta Lab
