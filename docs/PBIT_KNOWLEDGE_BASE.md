@@ -51,7 +51,7 @@ Además incluye:
 
 ### Alimentación recomendada
 
-El uso recomendado del P-Bit es con **3 baterías AAA** instaladas en su portapilas. Esta es la forma prevista para uso normal en aula, demostraciones y mediciones portátiles.
+El uso recomendado del P-Bit es con **4 baterías AAA** instaladas en su portapilas. Esta es la forma prevista para uso normal en aula, demostraciones y mediciones portátiles.
 
 Usar baterías AAA tiene varias ventajas:
 
@@ -955,7 +955,7 @@ En la versión actual, Demo recorre Inicio, Clima Lab, Termo Lab, Sensor Zone co
 
 | Problema | Causa probable | Acción |
 |---|---|---|
-| No enciende | Baterías agotadas o alimentación inestable | Cambiar 3 AAA; probar USB-C solo como diagnóstico |
+| No enciende | Baterías agotadas o alimentación inestable | Cambiar 4 AAA; probar USB-C solo como diagnóstico |
 | Pantalla muestra `Sin sensor` en Suelo | Sensor ausente o lectura inválida | Revisar conexión `IO35` |
 | Pantalla muestra `Sin sensor` en Termómetro | DS18B20 ausente o mal conectado | Revisar conexión `IO33` |
 | Suelo muestra porcentajes raros | Calibración no corresponde al sustrato | Recalibrar en `Suelo > Calibrar sensor` |
@@ -971,7 +971,7 @@ En la versión actual, Demo recorre Inicio, Clima Lab, Termo Lab, Sensor Zone co
 
 ## 24. Mantenimiento y recomendaciones
 
-- Usar 3 baterías AAA nuevas o en buen estado para actividades.
+- Usar 4 baterías AAA nuevas o en buen estado para actividades.
 - Retirar baterías si el dispositivo no se usará durante mucho tiempo.
 - Mantener seco el P-Bit; no es resistente al agua.
 - Conectar sensores externos con el dispositivo apagado cuando sea posible.
