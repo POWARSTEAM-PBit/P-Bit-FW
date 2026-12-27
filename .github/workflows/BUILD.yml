@@ -44,7 +44,6 @@ jobs:
           cp "$BUILD_DIR/firmware.map" "$ARTIFACT_DIR/"
           cp "$BUILD_DIR/bootloader.bin" "$ARTIFACT_DIR/"
           cp "$BUILD_DIR/partitions.bin" "$ARTIFACT_DIR/"
-          cp "$BUILD_DIR/idedata.json" "$ARTIFACT_DIR/"
           cp "$HOME/.platformio/packages/framework-arduinoespressif32/tools/partitions/boot_app0.bin" "$ARTIFACT_DIR/"
           (cd "$ARTIFACT_DIR" && sha256sum * > SHA256SUMS.txt)
       

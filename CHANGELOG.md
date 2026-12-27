@@ -2,6 +2,10 @@
 
 ## 2026-12-26
 
+### CI — Compilación y releases automáticas
+
+- `BUILD.yml` ya no copia `idedata.json`: es metadata para editores que `platformio run` no genera, y su ausencia detenía el job después de compilar. Se añadió el 2026-05-20 (`e7967dc`); la última release automática es del 2026-05-19. Sin cambios de firmware.
+
 ### Documentación — Alimentación: 4 baterías AAA
 
 - El P-Bit lleva **4 baterías AAA** (confirmado por Pablo como dato definitivo). Corregido `3 baterías AAA` en `README.md`, `docs/PBIT_KNOWLEDGE_BASE.md`, `docs/PROJECT.md`, `docs/USER_GUIDE.md`, `docs/TECHNICAL.md`, `docs/PRODUCTION_CHECKLIST.md`, `docs/PRODUCTION_RELEASE.md` y `docs/ROADMAP.md`. Las entradas antiguas de este changelog se conservan como historial. Solo Markdown: sin cambios de firmware.
