@@ -15,7 +15,7 @@ El historial de lo ya implementado está en `CHANGELOG.md`. Este documento prior
 | Build | ✅ `esp32dev` SUCCESS el 2026-10-12: base `23fdb57` + cambios locales de comportamiento/setup V1; cargado en COM8 con hashes verificados y reinicio RTS |
 | RAM estática | 18.4 % (`60 372` / `327 680` bytes); no mide todo el consumo runtime |
 | Flash | 74.7 % (`979 701` / `1 310 720` bytes) |
-| Alimentación | Producto recomendado con `3 baterías AAA`; USB-C para programación/alimentación auxiliar |
+| Alimentación | Producto recomendado con `4 baterías AAA`; USB-C para programación/alimentación auxiliar |
 | Carrusel activo | 11/12 pantallas con `PBIT_ENABLE_GRAPH_LAB=1` (`PLANTA LAB` aparece solo con Suelo conectado) |
 | Idiomas | ES / CAT / EN — i18n completo |
 | WiFi/BLE | WiFi sin configuración en firmware inicial; BLE factory-off interno, no público |
@@ -87,7 +87,7 @@ Por decisión del usuario el 2026-10-10, mantener abiertos la prueba final de 24
 
 ### Alimentación
 
-- [ ] Validar arranque, navegación y reposo con `3 baterías AAA` nuevas
+- [ ] Validar arranque, navegación y reposo con `4 baterías AAA` nuevas
 - [ ] Confirmar USB-C como programación/auxiliar 5 V, no alimentación principal de producto
 
 ### Sensores

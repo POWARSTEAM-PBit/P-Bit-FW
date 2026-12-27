@@ -38,7 +38,7 @@ El P-Bit es un dispositivo educativo ambiental basado en ESP32 que integra senso
 - navegación con encoder rotatorio
 - alertas visuales, sonoras y RGB
 - persistencia de configuración en NVS
-- alimentación de producto recomendada con `3 baterías AAA`; USB-C para programación/alimentación auxiliar 5 V
+- alimentación de producto recomendada con `4 baterías AAA`; USB-C para programación/alimentación auxiliar 5 V
 - WiFi/Bluetooth disponibles por hardware ESP32, sin WiFi configurado en firmware inicial
 - conectividad BLE opcional de fábrica/debug, oculta y desactivada por defecto
 - modos de ahorro de energía con reposo visible con `ZZZ`
@@ -99,7 +99,7 @@ Nota importante:
 - micrófono analógico con acondicionamiento por `LM358` y cápsula tipo `GM19767P`
 - sensor capacitivo de humedad de suelo externo
 - sonda `DS18B20` externa
-- portapilas para `3 baterías AAA` como alimentación recomendada de producto
+- portapilas para `4 baterías AAA` como alimentación recomendada de producto
 - USB-C para programación, monitor serie, flasheo y alimentación auxiliar 5 V
 
 ### Interfaz y salidas
@@ -803,7 +803,7 @@ También se genera un JSON compacto con claves:
 
 ### Alimentación física
 
-- Alimentación recomendada de producto: `3 baterías AAA` en portapilas.
+- Alimentación recomendada de producto: `4 baterías AAA` en portapilas.
 - USB-C: puerto de programación, flash y monitor serie; también puede entregar 5 V desde PC o powerbank como alimentación auxiliar.
 - Para documentación pública y aula, no presentar USB-C/powerbank como alimentación principal recomendada.
 - El firmware actual no documenta medición de nivel de batería ni selector de fuente; cualquier validación de autonomía debe hacerse en hardware.

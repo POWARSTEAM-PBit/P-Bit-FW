@@ -38,7 +38,7 @@ La build/carga del 2026-10-11 sobre base `3744f04` + mascota/efectos locales (RA
 - **Evidencia histórica:** entrada/salida Demo y fixes anti-flicker aprobados puntualmente; soak de `16 h 09 min` con BLE activo tras fix DHT RMT, sin Guru/IWDT/reinicios. Stack mínimo libre: DisplayTask 2108 bytes, SensorTask 1944 bytes. No valida este candidato.
 - **Pendientes aplazados:** prueba final de 24 h y validación física completa por unidad; no se iniciaron ni se aprobó entrega de producción. Incidencias de junio deben contrastarse con el seguimiento de [HARDWARE_VALIDATION_2026-06-04](HARDWARE_VALIDATION_2026-06-04.md), no tratarse automáticamente como bugs vigentes.
 
-Nota de producto: la alimentación recomendada de entrega/aula es `3 baterías AAA`. USB-C queda para programación, monitor serie y alimentación auxiliar 5 V por PC/powerbank; no presentarlo como alimentación principal.
+Nota de producto: la alimentación recomendada de entrega/aula es `4 baterías AAA`. USB-C queda para programación, monitor serie y alimentación auxiliar 5 V por PC/powerbank; no presentarlo como alimentación principal.
 
 Artefactos generados en `.pio/build/esp32dev/`:
 
@@ -118,7 +118,7 @@ No versionar nuevos `.bin`, `.elf`, `.map`, `.exe`, logs o temporales dentro del
 
 Después de flashear una unidad, cuando se retome la validación física completa (actualmente aplazada):
 
-- [ ] Confirmar arranque y navegación básica con `3 baterías AAA` nuevas.
+- [ ] Confirmar arranque y navegación básica con `4 baterías AAA` nuevas.
 - [ ] Confirmar USB-C para programación/alimentación auxiliar 5 V, sin presentarlo como alimentación principal.
 - [ ] Confirmar selector de idioma en primer arranque si la build limpió NVS.
 - [ ] Confirmar BLE apagado por defecto y sin publicidad `PBIT-XXXX`.

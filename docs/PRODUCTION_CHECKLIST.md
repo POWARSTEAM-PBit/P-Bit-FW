@@ -23,7 +23,7 @@ Prioridad: probar comportamiento y configuración V1 sin reabrir el diseño. Pre
 
 ## 2. Alimentación y conectividad de producto
 
-- [ ] Validar arranque y navegación básica con `3 baterías AAA` nuevas; esta es la alimentación recomendada para entrega/aula.
+- [ ] Validar arranque y navegación básica con `4 baterías AAA` nuevas; esta es la alimentación recomendada para entrega/aula.
 - [ ] Confirmar que el portapilas hace buen contacto y que no hay reinicios al mover suavemente el equipo.
 - [ ] Verificar USB-C para programación, monitor serie y alimentación auxiliar 5 V desde PC/powerbank.
 - [ ] No presentar USB-C/powerbank como alimentación principal recomendada en material de usuario.
